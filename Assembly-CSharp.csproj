@@ -49,8 +49,10 @@
     <Analyzer Include="D:\Create\Unity\Hub\6000.3.10f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\Systems\CanvasBehavior.cs" />
     <Compile Include="Assets\Scripts\Entities\Coin\CoinSpawner.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerControl.cs" />
+    <Compile Include="Assets\Scripts\Player\UpgradeSystem.cs" />
     <Compile Include="Assets\Scripts\Entities\Coin\CoinPool.cs" />
     <Compile Include="Assets\Scripts\Entities\Coin\CoinBehavior.cs" />
     <Compile Include="Assets\Scripts\Entities\Coin\CoinManager.cs" />
