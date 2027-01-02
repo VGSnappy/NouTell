@@ -75,6 +75,9 @@ public class CoinBehavior : MonoBehaviour
         Vector3 startScale = transform.localScale;
         float t = 0;
 
+            
+        player.GetComponent<PlayerControl>().score += 1;
+
         while (t < 1f)
         {
             t += Time.deltaTime * shrinkSpeed;

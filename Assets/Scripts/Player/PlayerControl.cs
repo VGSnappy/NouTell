@@ -4,12 +4,14 @@ using UnityEngine.InputSystem;
 public class PlayerControl : MonoBehaviour
 {
 
-    [SerializeField] float speed = 5f;
+    [SerializeField] public float speed = 5f;
     Vector2 moveInput = Vector2.zero;
 
 
+
     [Header("Player Stats")]
-    [SerializeField] int score = 0;
+    [SerializeField] public int level = 0;
+    [SerializeField] public int score = 0;
     [SerializeField] float hunger = 100;
 
 
@@ -18,6 +20,13 @@ public class PlayerControl : MonoBehaviour
     {
         Vector3 move = new Vector3(moveInput.x, 0, moveInput.y);
         transform.Translate(move * speed * Time.deltaTime, Space.World);
+
+        if (score > 20)
+        {
+            level += 1;
+            score = 0;
+            Debug.Log("Level Up! Level: " + level);
+        }
     }
 
     public void AddScore(int amount)
