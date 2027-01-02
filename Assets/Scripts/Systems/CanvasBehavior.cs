@@ -5,6 +5,9 @@ public class CanvasBehavior : MonoBehaviour
 {
 
     GameObject player;
+    [SerializeField] GameObject Score;
+    [SerializeField] GameObject Healt;
+
     Text canvasText;
 
 
@@ -12,12 +15,12 @@ public class CanvasBehavior : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        canvasText = gameObject.GetComponentInChildren<Text>();
         player = GameObject.FindGameObjectWithTag("Player");
     }
-     void Update()
+
+    void Update()
     {
-        canvasText.text = "Level: " + player.GetComponent<PlayerControl>().level + "\nScore: " + player.GetComponent<PlayerControl>().score;
+        Score.GetComponent<Text>().text = "Level: " + player.GetComponent<PlayerControl>().level + "\nScore: " + player.GetComponent<PlayerControl>().score;
     }
 
 }

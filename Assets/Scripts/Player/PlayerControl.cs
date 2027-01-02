@@ -8,6 +8,7 @@ public class PlayerControl : MonoBehaviour
     Vector2 moveInput = Vector2.zero;
 
 
+
     [Header("Player Stats")]
     [SerializeField] public int level = 0;
     [SerializeField] public int score = 0;
